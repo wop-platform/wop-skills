@@ -47,7 +47,7 @@ description: WOP 网关官方 CLI 基座——零代码执行（签名/调用/�
 
 > 对齐三元组：crypto-strategy-spec v0.3-reviewed + wop-sdk-spec v1.0-ratified + wop-python-sdk ≥0.2.0（0.1.x 无 ZA userId 显式化，D14 链不可用；`wop selftest` 行为断言是最终校验）
 > 状态：八件套全部可用（keygen/selftest/doctor/api/call/sign/verify/diagnose）；实模式调用需平台网关与发现端点（spec §7 开放项）
-> **安全纪律：先读 [SECURITY.md](../SECURITY.md)（S1–S8）——私钥边界与写操作确认是使用本 skill 的前提条件**
+> **安全纪律：先读 [SECURITY.md](https://github.com/wop-platform/wop-skills/blob/main/SECURITY.md)（S1–S8）——私钥边界与写操作确认是使用本 skill 的前提条件**
 
 ## 何时用
 
@@ -185,7 +185,7 @@ description: WOP 协议开发指导——canonicalRequest/必传 header 契约/�
 > 前置：需安装 **wop-cli** 基座（对拍/自测工具）；协议真源：
 > [crypto-strategy-spec](https://github.com/wop-platform/wop-specs/blob/main/crypto/crypto-strategy-spec.md) v0.3-reviewed
 > + [sdk-spec](https://github.com/wop-platform/wop-specs/blob/main/sdk/wop-sdk-spec.md) v1.0-ratified（含附录 D1–D5；§2.1 header 契约 / §2.2 错误契约 2026-08-31 增补；crypto D14 已钉）
-> **安全纪律：先读 [SECURITY.md](../SECURITY.md)——私钥边界优先于一切开发便利**
+> **安全纪律：先读 [SECURITY.md](https://github.com/wop-platform/wop-skills/blob/main/SECURITY.md)——私钥边界优先于一切开发便利**
 
 ## 何时用
 
@@ -586,7 +586,7 @@ description: WOP 对接排错——错误码目录与 I7 模糊错误二叉排�
 # wop-troubleshoot（排错 skill）
 
 > 前置：需安装 **wop-cli** 基座（diagnose/sign/doctor 工具）
-> **安全纪律：先读 [SECURITY.md](../SECURITY.md)——排错过程不得要求用户粘贴私钥（S3）**
+> **安全纪律：先读 [SECURITY.md](https://github.com/wop-platform/wop-skills/blob/main/SECURITY.md)——排错过程不得要求用户粘贴私钥（S3）**
 
 ## 何时用
 
