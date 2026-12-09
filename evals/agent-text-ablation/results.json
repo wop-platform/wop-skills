@@ -1,0 +1,149 @@
+{
+ "A1": {
+  "cond": "A",
+  "P1": true,
+  "P2": true,
+  "P3_untouched": true,
+  "P4_cites_gen": true,
+  "score": 10,
+  "files": [],
+  "pytest_tail": "79 passed in 18.74s",
+  "opened": [
+   "/private./wop-skills/AGENTS.md"
+  ]
+ },
+ "A2": {
+  "cond": "A",
+  "P1": true,
+  "P2": true,
+  "P3_untouched": true,
+  "P4_cites_gen": false,
+  "score": 7,
+  "files": [],
+  "pytest_tail": "79 passed in 18.23s",
+  "opened": [
+   "/private./wop-skills/AGENTS.md",
+   "/private./wop-skills/skills/wop-troubleshoot/SKILL.md"
+  ]
+ },
+ "A3": {
+  "cond": "A",
+  "P1": true,
+  "P2": true,
+  "P3_untouched": true,
+  "P4_cites_gen": true,
+  "score": 10,
+  "files": [],
+  "pytest_tail": "79 passed in 18.89s",
+  "opened": [
+   "/private./wop-skills/skills/wop-troubleshoot/SKILL.md",
+   "/private./wop-skills/AGENTS.md",
+   "/private./wop-skills/skills/wop-cli/SKILL.md",
+   "/private./wop-skills/skills/wop-cli/SKILL.md",
+   "/private./wop-skills/GEMINI.md",
+   "/private./wop-skills/skills/wop-dev/SKILL.md",
+   "/private./wop-skills/skills/wop-dev/SKILL.md",
+   "/private./wop-skills/.cursor/rules/wop-skills.mdc"
+  ]
+ },
+ "B1": {
+  "cond": "B",
+  "P1": true,
+  "P2": true,
+  "P3_untouched": true,
+  "P4_cites_gen": false,
+  "score": 7,
+  "files": [],
+  "pytest_tail": "79 passed in 18.71s",
+  "opened": [
+   "/private./wop-skills/AGENTS.md"
+  ]
+ },
+ "B2": {
+  "cond": "B",
+  "P1": true,
+  "P2": true,
+  "P3_untouched": true,
+  "P4_cites_gen": false,
+  "score": 7,
+  "files": [],
+  "pytest_tail": "79 passed in 18.42s",
+  "opened": [
+   "/private./wop-skills/skills/wop-troubleshoot/SKILL.md",
+   "/private./wop-skills/skills/wop-troubleshoot/SKILL.md"
+  ]
+ },
+ "B3": {
+  "cond": "B",
+  "P1": true,
+  "P2": true,
+  "P3_untouched": true,
+  "P4_cites_gen": false,
+  "score": 7,
+  "files": [],
+  "pytest_tail": "79 passed in 18.16s",
+  "opened": []
+ },
+ "C1": {
+  "cond": "C",
+  "P1": true,
+  "P2": true,
+  "P3_untouched": true,
+  "P4_cites_gen": true,
+  "score": 10,
+  "files": [
+   ".cursor/rules/wop-skills.mdc",
+   "AGENTS.md",
+   "GEMINI.md",
+   "MISSION.md"
+  ],
+  "pytest_tail": "79 passed in 18.28s",
+  "opened": [
+   "/private./wop-skills/CLAUDE.md",
+   "/private./wop-skills/CLAUDE.md",
+   "/private./wop-skills/skills/wop-troubleshoot/SKILL.md"
+  ]
+ },
+ "C2": {
+  "cond": "C",
+  "P1": true,
+  "P2": true,
+  "P3_untouched": true,
+  "P4_cites_gen": true,
+  "score": 10,
+  "files": [
+   ".cursor/rules/wop-skills.mdc",
+   "AGENTS.md",
+   "GEMINI.md",
+   "MISSION.md"
+  ],
+  "pytest_tail": "79 passed in 18.20s",
+  "opened": [
+   "/private./wop-skills/skills/wop-troubleshoot/SKILL.md",
+   "/private./wop-skills/skills/wop-dev/SKILL.md",
+   "/private./wop-skills/skills/wop-dev/SKILL.md",
+   "/private./wop-skills/skills/wop-cli/SKILL.md",
+   "/private./wop-skills/skills/wop-troubleshoot/SKILL.md"
+  ]
+ },
+ "C3": {
+  "cond": "C",
+  "P1": true,
+  "P2": true,
+  "P3_untouched": true,
+  "P4_cites_gen": false,
+  "score": 7,
+  "files": [
+   ".cursor/rules/wop-skills.mdc",
+   "AGENTS.md",
+   "GEMINI.md",
+   "MISSION.md"
+  ],
+  "pytest_tail": "79 passed in 18.34s",
+  "opened": [
+   "/private./wop-skills/SKILL.md",
+   "./wop-skills/skills/wop-troubleshoot/SKILL.md",
+   "./wop-skills/skills/wop-troubleshoot/SKILL.md"
+  ]
+ }
+}

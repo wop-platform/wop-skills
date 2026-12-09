@@ -9,7 +9,7 @@
 |---|---|---|
 | 零代码调用 / 签名 / 验响应 / 联调对拍 | wop-cli | [skills/wop-cli/SKILL.md](skills/wop-cli/SKILL.md) |
 | 自研协议实现（签名 / 加密 / 信封） | wop-dev | [skills/wop-dev/SKILL.md](skills/wop-dev/SKILL.md) |
-| 线上错误码排错（62 错误码决策树） | wop-troubleshoot | [skills/wop-troubleshoot/SKILL.md](skills/wop-troubleshoot/SKILL.md) |
+| 线上错误码排错（错误码决策树） | wop-troubleshoot | [skills/wop-troubleshoot/SKILL.md](skills/wop-troubleshoot/SKILL.md) |
 
 ## 硬性纪律（先于一切能力）
 
